@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CalcVault — MCA Java Practical Library</title>
+  <meta name="description" content="A cyberpunk calculator with a hidden Java practical program library for MCA 2nd Year 2026. Unlock with the secret passcode." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ CALCULATOR SCREEN -->
+  <div id="calculator-screen">
+    <div class="calc-wrapper">
+      <div class="calc-title">// CALCVAULT v1.0 //</div>
+
+      <div class="calc-display">
+        <div id="prev-expression"></div>
+        <div id="display">0</div>
+      </div>
+
+      <div class="calc-buttons">
+        <!-- Row 1 -->
+        <button class="btn clear" data-action="clear">C</button>
+        <button class="btn op"    data-action="back">⌫</button>
+        <button class="btn op"    data-action="pct">%</button>
+        <button class="btn op"    data-action="op" data-op="÷">÷</button>
+        <!-- Row 2 -->
+        <button class="btn" data-val="7">7</button>
+        <button class="btn" data-val="8">8</button>
+        <button class="btn" data-val="9">9</button>
+        <button class="btn op" data-action="op" data-op="×">×</button>
+        <!-- Row 3 -->
+        <button class="btn" data-val="4">4</button>
+        <button class="btn" data-val="5">5</button>
+        <button class="btn" data-val="6">6</button>
+        <button class="btn op" data-action="op" data-op="−">−</button>
+        <!-- Row 4 -->
+        <button class="btn" data-val="1">1</button>
+        <button class="btn" data-val="2">2</button>
+        <button class="btn" data-val="3">3</button>
+        <button class="btn op" data-action="op" data-op="+">+</button>
+        <!-- Row 5 -->
+        <button class="btn span2" data-val="0">0</button>
+        <button class="btn" data-val=".">.</button>
+        <button class="btn eq" data-action="eq">=</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ LIBRARY SCREEN -->
+  <div id="library-screen" class="hidden">
+
+    <div class="lib-header">
+      <div class="lib-topbar">
+        <button class="back-btn" id="back-btn">← Back</button>
+        <div class="lib-title-text">⟨ JAVA PROGRAM VAULT ⟩</div>
+        <span id="card-count">Showing 15 of 15 programs</span>
+      </div>
+      <div class="lib-search-row">
+        <input
+          type="text"
+          id="search-bar"
+          placeholder="Search programs... (Ctrl+K)"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+      <div id="recently-copied"></div>
+    </div>
+
+    <div class="lib-body">
+      <div id="cards-container"></div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════ FLOATING UI -->
+  <div id="toast">✓ Code Copied!</div>
+  <button id="scroll-top" title="Scroll to top">↑</button>
+
+  <!-- ═══════════════════════════════════════════ SCRIPTS -->
+  <script src="programs.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
